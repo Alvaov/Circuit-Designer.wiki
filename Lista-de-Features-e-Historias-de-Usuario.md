@@ -12,7 +12,7 @@
 
 # Features
 
-### Interfaz de usuario
+### Interfaz Gráfica
 3,5,6,7
 ### Uso de compuertas 
 2,4
