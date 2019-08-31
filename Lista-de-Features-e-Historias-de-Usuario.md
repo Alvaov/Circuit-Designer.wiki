@@ -1,0 +1,20 @@
+# Historias de Usuario
+
+1. Yo como cliente quiero una aplicación de escritorio para editar circuitos.
+2. Yo como cliente quiero disponer de compuertas logicas para la creacion del circuito.
+3. Yo como cliente quiero tener las compuertas preconstruidas (and, or, xor, nand, xnor, not, not) y las propias en una paleta.
+4. Yo como cliente quiero  poder crear mis propias compuertas con las preconstruidas para usarlas luego en el circuito.
+5. Yo como cliente quiero arrastrar las compuertas para conectarlas entre sí.
+6. Yo como cliente quiero etiquetas en las entradas y salidas para identificarlas rápidamente.
+7. Yo como cliente quiero que cada línea sea con un color diferente para no confundirlas.
+8. Yo como cliente quiero una tabla de verdad para ver las salidas con todas las entradas posibles.
+9. Yo como cliente quiero elegir las entradas para ver las salidas específicas del circuito con esas entradas.
+
+# Features
+
+### Interfaz de usuario
+3,5,6,7
+### Uso de compuertas 
+2,4
+### Prueba del circuito
+8,9
