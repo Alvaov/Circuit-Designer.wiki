@@ -10,6 +10,7 @@
 8. Yo como cliente quiero que cada línea sea con un color diferente para no confundirlas.
 9. Yo como cliente quiero una tabla de verdad para ver las salidas con todas las entradas posibles.
 10. Yo como cliente quiero elegir las entradas para ver las salidas específicas del circuito con esas entradas.
+11. Yo como cliente quiero poder acceder a una compuerta creada para modificarla
 
 # Features
 
