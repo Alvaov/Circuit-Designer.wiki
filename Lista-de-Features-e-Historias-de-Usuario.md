@@ -11,8 +11,7 @@
 9. Yo como cliente quiero una tabla de verdad para ver las salidas con todas las entradas posibles.
 10. Yo como cliente quiero elegir las entradas para ver las salidas específicas del circuito con esas entradas.
 11. Yo como cliente quiero poder acceder a una compuerta creada para modificarla.
-12. Yo como cliente quiero poder modificar las compuertas para mejor manejo del circuito
-
+12. Yo como cliente quiero ver las salidas del circuito con entradas específicas
 
 # Features
 
