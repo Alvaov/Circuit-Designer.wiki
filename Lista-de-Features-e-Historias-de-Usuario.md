@@ -3,7 +3,7 @@
 1. Yo como cliente quiero una aplicación de escritorio para editar circuitos.
 2. Yo como cliente quiero disponer de compuertas logicas para la creacion del circuito.
 3. Yo como cliente quiero tener las compuertas preconstruidas (and, or, xor, nand, xnor, not, not) 
-4. Yo como cliente quiero poder aaceder a las compuertas propias en una paleta.
+4. Yo como cliente quiero poder aceder a las compuertas propias en una paleta.
 5. Yo como cliente quiero  poder crear mis propias compuertas con las preconstruidas para usarlas luego en el circuito.
 6. Yo como cliente quiero arrastrar las compuertas para conectarlas entre sí.
 7. Yo como cliente quiero etiquetas en las entradas y salidas para identificarlas rápidamente.
