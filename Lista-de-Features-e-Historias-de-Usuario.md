@@ -16,7 +16,7 @@
 # Features
 
 ### Interfaz Gráfica
-3,4,5,6,7
+1,3,4,5,6,7
 ### Uso de compuertas 
 2,4
 ### Prueba del circuito
