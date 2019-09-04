@@ -1,0 +1,1 @@
+![](https://github.com/Alvaov/Circuit-Designer/blob/Trabajo/Modelo%20Dominio%20Circuit%20Desginer.png)
