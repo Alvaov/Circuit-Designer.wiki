@@ -1,7 +1,15 @@
 1. Simulación
 
+El algoritmo utilizado para la simulación del circuito con entradas específicas consiste en recorrer la lista en la que se almacenan las distintas compuertas que estén en la pantalla y analizar cada compuerta de manera que revisa las entradas y en caso de que todas tengan un valor realiza la operación que corresponda cambiando así la salida de la propia compuerta, y si esta está conectada a otras compuertas actualiza los valores de las entradas conectadas y reinicia su valor a Default, de esta forma deja el circuito listo para la próxima simulación que se requiera hacer, de esta manera se revisa el circuito hasta que el contador de entradas evaluadas sea igual al tamaño del circuito, en caso de que una salida no esté conectada se considera una salida final del circuito y se almacena en una lista de salidas por mostrar al usuario, estas son las que se colocan en una pantalla con los resultados del circuito. En caso de encontrar una entrada de usuario cuyo valor no esté asignado no ejecuta la simulación y se detiene ahí mismo.
+
 2. Calculos tabla de verdad
+
+El algoritmo encargado de calcular los valores de la tabla de verdad del circuito realiza un procedimiento donde calcula las particiones que debe hacer (cada cuántas filas debe escribir 1 o 0), además de tener un constador estático que le permite mantener la posición de la fila actual para la cual está creando valores. Ejemplo de esto; si se tienen 3 entradas son 8 filas, divide entre 2 y esa sería la partición de la primera fila donde cada cuatro filas debe cambiar el valor, de esta manera continua sucesivamente con las demás filas hasta que el número de la partición sea 1. Luego de esto toma dichos valores y los asigna a las entradas correspondientes en el circuito y simula siguiendo la misma lógica que el propio algoritmo de simulación y asignando las salidas a la lsita de valores de la fila. De esta forma asigna todos los valores (tanto entradas como salidas) para cada posible combinación según requiera la tabla de verdad.
 
 3. Encapsulamiento
 
-4.
+El proceso de encapsulamiento cubre varios pasos, entre ellos el primero es guardar una copia de la lista enlazada que contiene todas las compuertas, y las copia en un nuevo objeto que se añade a la paleta, así como también guarda una referencia a las entradas de usuario y salidas finales del circuito y las asocia a entradas y salidas propias del circuito encapsulado de forma tal que sean dependientes y sus valores sean siempre los mismos, agrega este elemento a la paleta y se realiza la configuración para el arrastre desde esta, luego de tener los datos almacenados y el nuevo circuito encapsulado y accesible en la paleta elimina cada compuerta de la pantalla de trabajo tanto a nivel lógico como visual. Además de la implementación de los enlaces a nivel gráfico al momento de conectar entradas o salidas a dicha compuerta encapsulada.
+
+4.Método de añadir al final de la lista doblemente enlazada
+
+Recibe un valor que es añadido en un nuevo nodo que pasará a formar parte de la lista, si la cabeza existe, crea el nuevo nodo, y define que el último nodo previo va a ser el anterior de este nuevo nodo, toma el antiguo último nodo y le asigna este nuevo nodo como el nodo siguiente, de esta forma de completa la adición al final de la lista.
