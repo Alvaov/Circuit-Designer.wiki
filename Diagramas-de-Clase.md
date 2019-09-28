@@ -4,4 +4,4 @@
 
 # Diagrama de Clases final
 
-![](https://github.com/Alvaov/Circuit-Designer/blob/Trabajo/Diagrama%20de%20clases%20UML%20Final.png)
+![](https://github.com/Alvaov/Circuit-Designer/blob/master/Diagrama%20de%20Clase%20UML%20Final.png)
