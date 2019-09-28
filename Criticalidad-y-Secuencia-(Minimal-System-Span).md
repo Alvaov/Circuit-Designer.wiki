@@ -1,0 +1,1 @@
+![](https://github.com/Alvaov/Circuit-Designer/blob/Trabajo/Criticalidad%20y%20secuencia.png)
